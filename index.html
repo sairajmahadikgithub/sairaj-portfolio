@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sairaj Pratap Mahadik — Full-Stack AI Developer</title>
+  <meta name="description" content="Portfolio of Sairaj Pratap Mahadik — Full-Stack AI Developer and Prompt Engineer at Zensar Technologies (Client: NVIDIA). Builder of citation-first Hybrid RAG systems and production-ready AI applications." />
+  <meta name="author" content="Sairaj Pratap Mahadik" />
+  <meta property="og:title" content="Sairaj Pratap Mahadik — Full-Stack AI Developer" />
+  <meta property="og:description" content="Citation-first Hybrid RAG systems, LLM integration, FastAPI, React.js, and cloud deployment." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5a0'/%3E%3Cstop offset='1' stop-color='%237c4dff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='%230b0f1a'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='url(%23g)' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-name">SAIRAJ<span class="dot">.</span>M</div>
+      <div class="preloader-bar"><span></span></div>
+      <div class="preloader-sub">Initializing portfolio<span class="ellipsis">...</span></div>
+    </div>
+  </div>
+
+  <!-- ===== Background layers ===== -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora-blob a1"></span>
+    <span class="aurora-blob a2"></span>
+    <span class="aurora-blob a3"></span>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- ===== Custom cursor ===== -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- ===== Scroll progress ===== -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="logo" data-magnetic>
+        <span class="logo-mark">&lt;S/&gt;</span>
+        <span class="logo-text">sairaj<span class="accent">.</span>m</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active" data-magnetic>Home</a>
+        <a href="#about" class="nav-link" data-magnetic>About</a>
+        <a href="#skills" class="nav-link" data-magnetic>Skills</a>
+        <a href="#experience" class="nav-link" data-magnetic>Experience</a>
+        <a href="#projects" class="nav-link" data-magnetic>Projects</a>
+        <a href="#education" class="nav-link" data-magnetic>Education</a>
+        <a href="#contact" class="nav-link nav-cta" data-magnetic>Contact</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="reveal hero-tag">
+            <span class="status-pulse"></span>
+            Available for opportunities · Pune, India
+          </div>
+          <h1 class="reveal hero-title">
+            Hi, I'm <span class="gradient-text">Sairaj</span>
+            <span class="hero-fullname">Pratap Mahadik</span>
+          </h1>
+          <div class="reveal hero-type-wrap">
+            <span class="type-prefix">$ whoami →</span>
+            <span class="hero-type" id="hero-type"></span>
+            <span class="type-caret"></span>
+          </div>
+          <p class="reveal hero-summary">
+            Full-Stack AI Developer and MCA student (CGPA 8.5/10) building production-ready AI systems —
+            from a citation-first <strong>Hybrid RAG platform</strong> to an e-governance portal hitting
+            <strong>94.3% OCR accuracy</strong>. Currently a Prompt Engineer (Robotics Data Annotation) at
+            Zensar Technologies, serving <strong>Client: NVIDIA</strong>.
+          </p>
+          <div class="reveal hero-actions">
+            <a href="#projects" class="btn btn-primary btn-lg" data-magnetic>
+              Explore My Work
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost btn-lg" data-magnetic>Get In Touch</a>
+          </div>
+          <div class="reveal hero-socials">
+            <a href="https://github.com/sairajmahadikgithub" target="_blank" rel="noopener" class="social-btn" data-magnetic aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.05.78 2.12v3.15c0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/sairaj-mahadik" target="_blank" rel="noopener" class="social-btn" data-magnetic aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+            </a>
+            <a href="https://sairajmahadikgithub.github.io" target="_blank" rel="noopener" class="social-btn" data-magnetic aria-label="Website">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20z"/></svg>
+            </a>
+            <a href="mailto:sairajmahadik2003@gmail.com" class="social-btn" data-magnetic aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-wrap">
+            <div class="hero-photo-ring"></div>
+            <div class="hero-photo-ring hero-photo-ring-2"></div>
+            <div class="hero-photo-frame">
+              <img src="images/sairaj.jpg" alt="Sairaj Pratap Mahadik — Full-Stack AI Developer" class="hero-photo" />
+            </div>
+            <div class="hero-photo-badge badge-tl">
+              <span class="hpb-icon">💼</span>
+              <span class="hpb-text"><strong>Zensar × NVIDIA</strong><small>Prompt Engineer</small></span>
+            </div>
+            <div class="hero-photo-badge badge-br">
+              <span class="hpb-icon">🎓</span>
+              <span class="hpb-text"><strong>MCA · 8.5 CGPA</strong><small>Yashoda Tech Campus</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#stats" class="scroll-hint" aria-label="Scroll down">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span class="scroll-label">scroll</span>
+      </a>
+    </section>
+
+    <!-- ===== Stats ===== -->
+    <section class="stats-band section" id="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal">
+          <div class="stat-num"><span class="counter" data-target="94.3" data-decimals="1">0</span><span class="stat-unit">%</span></div>
+          <div class="stat-label">OCR Accuracy — e-governance portal</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-num"><span class="counter" data-target="29">0</span><span class="stat-unit">+</span></div>
+          <div class="stat-label">Passing pytest tests — PlayPulse AI</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-num"><span class="counter" data-target="8.5" data-decimals="1">0</span><span class="stat-unit">/10</span></div>
+          <div class="stat-label">MCA CGPA</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-num"><span class="counter" data-target="47000">0</span><span class="stat-unit">+</span></div>
+          <div class="stat-label">Hackathon competitors faced nationwide</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// about</span>
+          <h2 class="section-title">Who <span class="gradient-text">I Am</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a <strong>Full-Stack AI Developer</strong> and MCA student who treats "production-ready"
+              as the default, not the stretch goal. I design and ship complete AI systems end-to-end:
+              REST APIs in <strong>FastAPI</strong>, responsive frontends in <strong>React.js</strong>,
+              robust database architecture in <strong>SQL</strong>, and LLM integration with real guardrails —
+              retrieval confidence thresholds, citation-first answers, and abstention instead of hallucination.
+            </p>
+            <p>
+              At Zensar Technologies, I work as a <strong>Prompt Engineer (Robotics Data Annotation)</strong>
+              for <strong>Client: NVIDIA</strong> — building high-precision training datasets from robotics video
+              analysis, action recognition, timestamp labeling, object tracking, and spatial reasoning, all under
+              strict quality benchmarks.
+            </p>
+            <p>
+              What recruiters remember: I combine <strong>competitive-programming fundamentals</strong> (C/C++ podium finishes)
+              with modern <strong>cloud + GenAI engineering</strong> — AWS GenAI and Google Cloud certified —
+              and I verify everything I build with tests before it ships.
+            </p>
+            <div class="about-chips">
+              <span class="chip">📍 Pune, Maharashtra, India</span>
+              <span class="chip">🎓 MCA · CGPA 8.5/10</span>
+              <span class="chip">🎓 BCA · CGPA 9.38/10</span>
+              <span class="chip">🧠 LLM + RAG Specialist</span>
+              <span class="chip">☁️ AWS GenAI &amp; GCP Certified</span>
+            </div>
+          </div>
+          <div class="about-highlight reveal">
+            <div class="terminal-window">
+              <div class="code-titlebar">
+                <span class="tb r"></span><span class="tb y"></span><span class="tb g"></span>
+                <span class="code-file">highlights.log</span>
+              </div>
+              <ul class="terminal-list">
+                <li><span class="log-ok">✔</span> Deployed Hybrid RAG (ChromaDB + BM25, RRF fusion) to cloud</li>
+                <li><span class="log-ok">✔</span> SSE streaming with clickable inline citations [1][2]</li>
+                <li><span class="log-ok">✔</span> Multilingual review classification — EN / HI / MR / Hinglish</li>
+                <li><span class="log-ok">✔</span> Compliance-first Reply Copilot with human-in-the-loop</li>
+                <li><span class="log-ok">✔</span> 94.3% OCR accuracy on e-governance pipeline</li>
+                <li><span class="log-ok">✔</span> Dockerized full-stack delivery: Vercel + Render</li>
+                <li><span class="log-ok">✔</span> Nationwide hackathon finalist — 47,000+ participants</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// skills</span>
+          <h2 class="section-title">My <span class="gradient-text">Arsenal</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal" data-tilt>
+            <div class="skill-icon">🧩</div>
+            <h3>Languages</h3>
+            <div class="skill-tags">
+              <span>Python</span><span>C++</span><span>JavaScript</span>
+              <span>SQL</span><span>PHP</span><span>HTML5</span><span>CSS3</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-tilt>
+            <div class="skill-icon">⚙️</div>
+            <h3>Frameworks &amp; Libraries</h3>
+            <div class="skill-tags">
+              <span>FastAPI</span><span>React.js</span><span>Flask</span>
+              <span>Tailwind CSS</span><span>Bootstrap</span><span>OpenCV</span><span>Tesseract OCR</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-tilt>
+            <div class="skill-icon">🤖</div>
+            <h3>AI &amp; Generative AI</h3>
+            <div class="skill-tags">
+              <span>Hybrid RAG</span><span>RRF Fusion</span><span>Prompt Engineering</span>
+              <span>LLMs</span><span>Google Gemini AI</span><span>OpenAI API</span>
+              <span>ChromaDB</span><span>BM25</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-tilt>
+            <div class="skill-icon">🗄️</div>
+            <h3>Databases &amp; APIs</h3>
+            <div class="skill-tags">
+              <span>MySQL</span><span>SQLite</span><span>REST APIs</span>
+              <span>Server-Sent Events (SSE)</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-tilt>
+            <div class="skill-icon">☁️</div>
+            <h3>Tools &amp; Cloud</h3>
+            <div class="skill-tags">
+              <span>Git</span><span>GitHub</span><span>Docker</span>
+              <span>Vercel</span><span>Render</span><span>VS Code</span>
+            </div>
+          </div>
+          <div class="skill-card skill-card-accent reveal" data-tilt>
+            <div class="skill-icon">✨</div>
+            <h3>How I Work</h3>
+            <ul class="skill-points">
+              <li>Test-first mindset — 29 pytest tests on my flagship project</li>
+              <li>Guardrails over vibes — abstention when confidence is low</li>
+              <li>Ship to real users — deployed, not just demoed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="marquee reveal" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Python</span><i>◆</i><span>FastAPI</span><i>◆</i><span>React.js</span><i>◆</i><span>Hybrid RAG</span><i>◆</i><span>Google Gemini</span><i>◆</i><span>ChromaDB</span><i>◆</i><span>BM25</span><i>◆</i><span>Docker</span><i>◆</i><span>SQL</span><i>◆</i><span>Prompt Engineering</span><i>◆</i><span>NVIDIA Robotics</span><i>◆</i><span>SSE Streaming</span><i>◆</i>
+            <span>Python</span><i>◆</i><span>FastAPI</span><i>◆</i><span>React.js</span><i>◆</i><span>Hybrid RAG</span><i>◆</i><span>Google Gemini</span><i>◆</i><span>ChromaDB</span><i>◆</i><span>BM25</span><i>◆</i><span>Docker</span><i>◆</i><span>SQL</span><i>◆</i><span>Prompt Engineering</span><i>◆</i><span>NVIDIA Robotics</span><i>◆</i><span>SSE Streaming</span><i>◆</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// experience</span>
+          <h2 class="section-title">Where I've <span class="gradient-text">Worked</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-tilt>
+              <div class="timeline-meta">
+                <span class="badge badge-now">Current</span>
+                <span class="timeline-date">Nov 2026 – Present</span>
+              </div>
+              <h3 class="timeline-role">Prompt Engineer <span class="dim">· Robotics Data Annotation</span></h3>
+              <div class="timeline-org">
+                Zensar Technologies Limited
+                <span class="org-sep">·</span> Kharadi, Pune
+                <span class="badge badge-client">Client: NVIDIA</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Perform <strong>robotics video analysis</strong> and action recognition to build high-precision training datasets supporting <strong>NVIDIA robotics AI models</strong>.</li>
+                <li>Execute accurate <strong>action timestamp labeling</strong>, object tracking, classification, and spatial reasoning across complex movement sequences.</li>
+                <li>Maintain consistent annotation accuracy, edge-case resolution, and structured technical documentation across daily production pipelines in compliance with strict quality benchmarks.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// projects</span>
+          <h2 class="section-title">Things I've <span class="gradient-text">Built</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-tilt>
+            <div class="project-top">
+              <span class="project-index">01</span>
+              <div class="project-links">
+                <a href="https://github.com/sairajmahadikgithub" target="_blank" rel="noopener" aria-label="GitHub repository">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.05.78 2.12v3.15c0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                </a>
+                <a href="https://sairajmahadikgithub.github.io" target="_blank" rel="noopener" aria-label="Live demo">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">CiteGuard <span class="dim">— Citation-First Hybrid RAG System</span></h3>
+            <p class="project-desc">
+              A hybrid retrieval pipeline that fuses <strong>ChromaDB vector search</strong> with <strong>BM25 keyword
+              retrieval</strong> via <strong>Reciprocal Rank Fusion (RRF)</strong> for high-precision document Q&amp;A —
+              with a zero-hallucination abstention guardrail that blocks LLM calls whenever retrieval confidence
+              falls below threshold.
+            </p>
+            <ul class="project-points">
+              <li>Real-time <strong>Server-Sent Events (SSE)</strong> streaming with clickable inline citations <code>[1][2]</code></li>
+              <li>Responsive React split-pane UI with streaming answers and source links</li>
+              <li>Containerized full-stack delivery — <strong>Docker</strong>, deployed on <strong>Vercel</strong> (frontend) + <strong>Render</strong> (backend)</li>
+            </ul>
+            <div class="project-tags">
+              <span>Python</span><span>FastAPI</span><span>React.js</span><span>ChromaDB</span>
+              <span>BM25</span><span>Google Gemini AI</span><span>Tailwind CSS</span><span>Docker</span>
+              <span>Vercel</span><span>Render</span>
+            </div>
+            <span class="project-year">2026</span>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-top">
+              <span class="project-index">02</span>
+              <div class="project-links">
+                <a href="https://github.com/sairajmahadikgithub" target="_blank" rel="noopener" aria-label="GitHub repository">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.05.78 2.12v3.15c0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                </a>
+                <a href="https://sairajmahadikgithub.github.io" target="_blank" rel="noopener" aria-label="Live demo">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">PlayPulse AI <span class="dim">— App Review Intelligence &amp; Reply Copilot</span></h3>
+            <p class="project-desc">
+              A single-origin full-stack web app that ingests <strong>Google Play Store reviews</strong> via
+              URL/package extraction, deduplicates them in SQLite, and classifies them with AI — sentiment, topic,
+              urgency, spam, and multilingual text (EN / HI / MR / Hinglish).
+            </p>
+            <ul class="project-points">
+              <li><strong>Google Gemini API</strong> classification with a deterministic heuristic fallback</li>
+              <li>1–2 star / crash-spike alerts and competitor comparison views</li>
+              <li>Read-only, compliance-first <strong>Reply Copilot</strong> (manual Play Console workflow)</li>
+              <li>TF-IDF + cosine similarity RAG chatbot with exact review citations and abstention — verified by <strong>29 passing pytest tests</strong></li>
+            </ul>
+            <div class="project-tags">
+              <span>Python</span><span>FastAPI</span><span>React.js</span><span>Tailwind CSS</span>
+              <span>SQLite</span><span>SQLAlchemy</span><span>scikit-learn</span>
+              <span>Google Gemini API</span><span>pytest</span>
+            </div>
+            <span class="project-year">2026</span>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-top">
+              <span class="project-index">03</span>
+              <div class="project-links">
+                <a href="https://github.com/sairajmahadikgithub" target="_blank" rel="noopener" aria-label="GitHub repository">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.05.78 2.12v3.15c0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">E-Governance Document Portal <span class="dim">— OCR Digitization Pipeline</span></h3>
+            <p class="project-desc">
+              A citizen-service portal that digitizes government document workflows with an OCR ingestion
+              pipeline, converting scanned paperwork into structured, searchable records with
+              <strong>94.3% extraction accuracy</strong> and SQL-backed storage.
+            </p>
+            <ul class="project-points">
+              <li><strong>Tesseract OCR + OpenCV</strong> preprocessing for skew correction and noise cleanup before extraction</li>
+              <li>Field-level validation and structured persistence into <strong>MySQL</strong> with normalized schemas</li>
+              <li><strong>PHP</strong> server layer exposing REST-style endpoints for document intake and status tracking</li>
+              <li>Accuracy measured across real scanned document batches — <strong>94.3%</strong> end-to-end</li>
+            </ul>
+            <div class="project-tags">
+              <span>PHP</span><span>MySQL</span><span>Python</span><span>Tesseract OCR</span>
+              <span>OpenCV</span><span>REST APIs</span><span>HTML5/CSS3</span>
+            </div>
+            <span class="project-year">2025</span>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-top">
+              <span class="project-index">04</span>
+              <div class="project-links">
+                <a href="https://github.com/sairajmahadikgithub" target="_blank" rel="noopener" aria-label="GitHub repository">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.05.78 2.12v3.15c0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                </a>
+                <a href="#copilot-launcher" aria-label="Try the live copilot on this page">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Portfolio AI Copilot <span class="dim">— Citation-First Assistant (You're Looking At It)</span></h3>
+            <p class="project-desc">
+              The assistant floating on this very page: a <strong>zero-backend mini-RAG</strong> that answers
+              recruiter questions about this portfolio using retrieval over its own knowledge base — with
+              a confidence threshold that makes it <strong>abstain</strong> instead of guessing.
+            </p>
+            <ul class="project-points">
+              <li>Token-overlap retrieval scoring across portfolio documents with a <strong>dynamic confidence threshold</strong></li>
+              <li>Answers stream in with <strong>clickable citation pills</strong> that scroll to the exact source section</li>
+              <li>Optional <strong>Google Gemini</strong> live mode — grounded in the same context, API key kept client-side in localStorage</li>
+              <li>Graceful degradation: LLM failure falls back to offline retrieval, never to invention</li>
+            </ul>
+            <div class="project-tags">
+              <span>JavaScript</span><span>Vanilla DOM</span><span>Retrieval Scoring</span>
+              <span>Gemini API</span><span>localStorage</span><span>SSE-style Streaming UI</span>
+            </div>
+            <span class="project-year">2026</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education + Certifications + Achievements ===== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// education &amp; credentials</span>
+          <h2 class="section-title">Learning <span class="gradient-text">Path</span></h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card reveal" data-tilt>
+            <div class="edu-icon">🎓</div>
+            <div class="edu-body">
+              <h3>MCA — Master of Computer Applications</h3>
+              <div class="edu-org">Yashoda Technical Campus, Satara</div>
+              <div class="edu-meta"><span class="badge badge-grade">CGPA 8.5 / 10</span><span class="edu-date">2025 – 2027</span></div>
+            </div>
+          </div>
+          <div class="edu-card reveal" data-tilt>
+            <div class="edu-icon">🎓</div>
+            <div class="edu-body">
+              <h3>BCA — Bachelor of Computer Applications</h3>
+              <div class="edu-org">Dhananjayrao Gadgil College of Commerce, Satara</div>
+              <div class="edu-meta"><span class="badge badge-grade">CGPA 9.38 / 10</span><span class="edu-date">2021 – 2024</span></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-head reveal">Certifications</h3>
+        <div class="cert-grid">
+          <div class="cert-card reveal" data-tilt><span class="cert-icon">☁️</span><div><strong>AWS Generative AI Developer (AIP-C01)</strong><small>Architecting GenAI Solutions · RPG / Zensar · 2026</small></div></div>
+          <div class="cert-card reveal" data-tilt><span class="cert-icon">🌐</span><div><strong>Google Associate Cloud Engineer</strong><small>Google Cloud Overview · RPG / Zensar · 2026</small></div></div>
+          <div class="cert-card reveal" data-tilt><span class="cert-icon">🧬</span><div><strong>Generative AI Foundation</strong><small>OutSkill · 2026</small></div></div>
+          <div class="cert-card reveal" data-tilt><span class="cert-icon">🧮</span><div><strong>SQL (Advanced)</strong><small>HackerRank · 2025</small></div></div>
+          <div class="cert-card reveal" data-tilt><span class="cert-icon">💻</span><div><strong>Software Engineer Intern</strong><small>HackerRank · 2025</small></div></div>
+        </div>
+
+        <h3 class="sub-head reveal">Achievements</h3>
+        <div class="ach-grid">
+          <div class="ach-card reveal" data-tilt>
+            <span class="ach-medal">🏆</span>
+            <strong>HackVega 2.0 — Nationwide Hackathon</strong>
+            <small>Competed nationally alongside 47,000+ participants across India · myCareernet / HirePro · 2026</small>
+          </div>
+          <div class="ach-card reveal" data-tilt>
+            <span class="ach-medal">🥉</span>
+            <strong>3rd Place — C/C++ Coding Competition</strong>
+            <small>DGCC College, Satara · 2024</small>
+          </div>
+          <div class="ach-card reveal" data-tilt>
+            <span class="ach-medal">🥈</span>
+            <strong>Runner-up — C/C++ Coding Competition</strong>
+            <small>KBP College, Satara · 2023</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <div class="section-head center">
+            <span class="section-eyebrow">// contact</span>
+            <h2 class="section-title">Let's Build <span class="gradient-text">Something Real</span></h2>
+            <p class="contact-sub">
+              Hiring for full-stack, AI, or data roles? I reply fast, ship faster.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="mailto:sairajmahadik2003@gmail.com?subject=Opportunity%20for%20Sairaj%20Mahadik" data-magnetic>
+              ✉️ sairajmahadik2003@gmail.com
+            </a>
+            <a class="btn btn-ghost btn-lg" href="tel:+919307293998" data-magnetic>📞 +91 93072 93998</a>
+          </div>
+          <div class="contact-cards">
+            <a class="contact-card" href="https://linkedin.com/in/sairaj-mahadik" target="_blank" rel="noopener" data-tilt>
+              <span class="cc-icon">in</span>
+              <span class="cc-label">LinkedIn</span>
+              <span class="cc-value">/in/sairaj-mahadik</span>
+            </a>
+            <a class="contact-card" href="https://github.com/sairajmahadikgithub" target="_blank" rel="noopener" data-tilt>
+              <span class="cc-icon">gh</span>
+              <span class="cc-label">GitHub</span>
+              <span class="cc-value">/sairajmahadikgithub</span>
+            </a>
+            <a class="contact-card" href="https://sairajmahadikgithub.github.io" target="_blank" rel="noopener" data-tilt>
+              <span class="cc-icon">www</span>
+              <span class="cc-label">Website</span>
+              <span class="cc-value">sairajmahadikgithub.github.io</span>
+            </a>
+            <div class="contact-card static" data-tilt>
+              <span class="cc-icon">📍</span>
+              <span class="cc-label">Location</span>
+              <span class="cc-value">Pune, Maharashtra, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Designed &amp; built by <span class="gradient-text">Sairaj Pratap Mahadik</span></span>
+      <span class="footer-dim">Full-Stack AI Developer · Prompt Engineer · MCA Student</span>
+    </div>
+  </footer>
+
+  <!-- ===== AI Portfolio Copilot (offline, citation-first) ===== -->
+  <button class="copilot-launcher" id="copilot-launcher" aria-label="Open AI copilot chat">
+    <span class="copilot-spark">✦</span>
+    <span class="copilot-launcher-label">Ask AI</span>
+    <span class="copilot-ping"></span>
+  </button>
+
+  <div class="copilot" id="copilot" role="dialog" aria-label="Portfolio AI copilot" aria-hidden="true">
+    <div class="copilot-head">
+      <div class="copilot-id">
+        <span class="copilot-avatar">◈</span>
+        <div class="copilot-id-text">
+          <strong>Portfolio Copilot</strong>
+          <small id="copilot-mode-label">citation-first · abstains when unsure</small>
+        </div>
+      </div>
+      <div class="copilot-head-actions">
+        <button class="copilot-icon-btn" id="copilot-settings-btn" aria-label="AI settings" title="Gemini API key (optional)">⚙</button>
+        <button class="copilot-icon-btn" id="copilot-close" aria-label="Close copilot">✕</button>
+      </div>
+    </div>
+
+    <div class="copilot-settings" id="copilot-settings" hidden>
+      <label for="copilot-key">Optional: paste a Google Gemini API key to enable live LLM answers. It is stored only in this browser (localStorage) and sent only to Google.</label>
+      <div class="copilot-settings-row">
+        <input type="password" id="copilot-key" placeholder="Gemini API key (optional)" autocomplete="off" />
+        <button id="copilot-key-save" class="copilot-key-btn">Save</button>
+      </div>
+      <small id="copilot-mode-note">Current mode: offline retrieval</small>
+    </div>
+
+    <div class="copilot-body" id="copilot-body">
+      <div class="msg bot">
+        <div class="msg-bubble">
+          Namaste! I'm Sairaj's portfolio copilot. Ask me about his skills, his NVIDIA work at Zensar,
+          the CiteGuard AI projects, education, certifications, or how to contact him —
+          every answer cites the exact section it came from.
+        </div>
+      </div>
+    </div>
+
+    <div class="copilot-chips" id="copilot-chips">
+      <button data-q="What AI projects has Sairaj built?">🤖 AI projects?</button>
+      <button data-q="What does Sairaj do at Zensar for NVIDIA?">🎮 NVIDIA work</button>
+      <button data-q="What are Sairaj's skills and certifications?">🛠 Skills &amp; certs</button>
+      <button data-q="How can I contact Sairaj?">📬 Contact</button>
+    </div>
+
+    <div class="copilot-input">
+      <input id="copilot-text" type="text" placeholder="Ask anything about Sairaj..." autocomplete="off" />
+      <button id="copilot-send" aria-label="Send message">➤</button>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
